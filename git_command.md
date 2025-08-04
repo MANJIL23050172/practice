@@ -13,3 +13,12 @@
 
 # status 
  git status --> 
+
+# Create new branch
+ git branch branch_name
+
+ # Switch branch
+ git checkout branch_name
+
+ # list out all the branches 
+ gir branch
